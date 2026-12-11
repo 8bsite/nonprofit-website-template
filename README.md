@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my organisation: name, city, registered charity number, causes, real opportunities with day, time, length and places left, age and background check rules, donation amounts, budget, contacts>. Replace first the demo name, Glasgow places and Scottish terms, the six open hours, the quotes and the money figures. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script, ids, data-8b attributes and listed classes; add no library. Never invent figures, quotes, charity numbers or contacts.
 ```
 
-Using a nonprofit website template for Claude Code, Cursor or Codex goes fastest when the agent gets the facts only the organisation has: name, charity number, causes, real opportunities with day, time and places, age and background check rules, gift amounts. The demo invents all of these, with the quotes and money figures. Replace them first, then the Glasgow names and Scottish terms such as the PVG check. The whole site is [one long volunteering page](https://8b.com/templates/one-page/), so the agent reads it in one pass.
+Using a nonprofit website template for Claude Code, Cursor or Codex goes fastest when the agent gets the facts only the organisation has: name, charity number, causes, real opportunities with day, time and places, age and background check rules, gift amounts. The demo invents all of these, with the quotes and money figures. Replace them first, then the Glasgow names and Scottish terms such as the PVG check. The whole site is one long volunteering page, a [single page template](https://8b.com/templates/one-page/) for a charity, so the agent reads it in one pass.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=nonprofit-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -64,10 +64,10 @@ No agent? Click **[Use this template](https://github.com/new?template_name=nonpr
 ## Questions
 
 **Is this a free non-profit website template?**  
-Yes. The code is MIT licensed and sits in one index.html with inline CSS and scripts, no JavaScript libraries and no script from a CDN. The fonts come from Google Fonts, and the 24 photos stay on Unsplash's servers and are listed in CREDITS.md. On Replit, [the volunteer network card](https://8b.com/templates/for-replit/) opens Agent with this design's prompt.
+Yes. The code is MIT licensed and sits in one index.html with inline CSS and scripts, no JavaScript libraries and no script from a CDN. The fonts come from Google Fonts, and the 24 photos stay on Unsplash's servers and are listed in CREDITS.md. On Replit, the volunteer network card among the [Replit HTML templates](https://8b.com/templates/for-replit/) opens Agent with this design's prompt.
 
 **Do the donation and sign-up forms work?**  
-No, neither sends anything. The donation form only shows a preview message and the sign-up form checks the name and email, then shows a thank-you line. Connect sign-up with Formspree or Netlify Forms, and point Give now at your own donation page or payment link.
+No, neither sends anything. The donation form only shows a preview message and the sign-up form checks the name and email, then shows a thank-you line. Connect sign-up with Formspree or Netlify Forms, and point Give now at your own donation page or payment link. Developers get a Next.js version in the repo's nextjs folder, a [Next.js template on GitHub](https://8b.com/templates/free-react/) that is free under MIT and readable by coding agents.
 
 **Can I get a site like this without editing code?**  
 Yes, with [8B's AI website builder](https://8b.com/). Describe the site in a sentence and it designs a new one, not this template. Designing and restyling are free; publishing with hosting, HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It also runs inside Claude and ChatGPT.
@@ -80,6 +80,15 @@ As an ngo website template it suits a network that lists dated slots near the vi
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/nonprofit-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
